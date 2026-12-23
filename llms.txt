@@ -1,0 +1,21 @@
+# Monitored Loss Capacity Plateau
+
+> For a fixed vacuum splitter with an exact count of the collected light, a finite mean signal budget attains the best quantum rate. A finite per-mode input cutoff always incurs a gap. The count is sent to the receiver only, and every trial counts.
+
+## Reading routes
+
+- [Main result](README.md) gives the question, resource comparison and an example in qubits per mode.
+- [Channel](science/model.md) specifies the task, charged resources, degradation, coherent information, recoupled counts and strict concavity. Use this first for questions about arbitrary encoders or correlated inputs.
+- [Escape bound](science/escape.md) derives the bright thermal limit and shows why finite brightness can beat it. Divergence of the mean alone does not imply escape in probability.
+- [Plateau](science/plateau.md) proves a uniform moment by predicting a threshold flag. The first saturation energy is the mean of the unique optimal number law.
+- [Peak cost](science/peak.md) proves both directions of the cutoff law, including reoptimization, the tail law and the gap for Gaussian one-mode marginals of the average input.
+- [Physical interpretation](science/interpretation.md) explains which claims survive at the boundaries and distinguishes a source ceiling from clipping a detector record.
+
+## Study and checks
+
+- [Bridge](learning/WILDE_BRIDGE.md) connects Wilde's information theory to the optical model.
+- [Milestones](learning/MILESTONES.md) gives the 30 understanding targets in dependency order.
+- [Reproduction](verification/README.md) explains python3 verification/run_all.py and its finite certificate. The example supplies a lower bound on capacity.
+- [Prior results](references/RELATED_WORK.md) credits the earlier counting formula, detector benchmarks and technical dependencies. See also the [bibliography](references/references.bib).
+
+All proofs use nats. Divide by ln 2 for qubits. The constants in the peak exponent depend on the fixed splitter. Rate precision and error in entanglement transmission are separate quantities.
